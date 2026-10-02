@@ -1,0 +1,9 @@
+# Scan results may contain customer/instrument data - do not commit or share
+reports/
+cases/
+__pycache__/
+DESKTOP-*/
+*.evtx
+*.bak
+*.reg
+*.zip

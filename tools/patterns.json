@@ -1,0 +1,69 @@
+{
+  "_comment": "Case-insensitive regular expressions used by scan_folder.py. Add system-specific error codes/messages here. A line is classified by the first matching list in order fatal > error > warning. 'ignore' text is removed before matching (prevents false positives like '0 errors'). 'markers' flag state changes (startup, shutdown, restart, login, version).",
+  "fatal": [
+    "\\bfatal\\b",
+    "\\bcritical\\b",
+    "\\bcrash(ed|ing)?\\b",
+    "\\bpanic\\b",
+    "unhandled exception",
+    "access violation",
+    "\\bout of memory\\b",
+    "\\bemergency stop\\b",
+    "\\be-?stop\\b"
+  ],
+  "error": [
+    "\\berror\\b",
+    "\\berr\\b",
+    "\\bexception\\b",
+    "\\bfail(ed|ure|ures|s)?\\b",
+    "\\babort(ed|ing)?\\b",
+    "\\btime(d)? ?out\\b",
+    "\\brefused\\b",
+    "\\bdenied\\b",
+    "\\bunable to\\b",
+    "\\bcannot\\b",
+    "\\bcould not\\b",
+    "\\bnot found\\b",
+    "\\bcorrupt(ed|ion)?\\b",
+    "\\btraceback\\b",
+    "\\b0x8[0-9a-f]{7}\\b",
+    "\\bjam(med)?\\b",
+    "\\bclog(ged)?\\b",
+    "\\bmalfunction\\b",
+    "\\bfault\\b"
+  ],
+  "warning": [
+    "\\bwarn(ing)?s?\\b",
+    "\\bretry(ing)?\\b",
+    "\\bretries\\b",
+    "\\bdeprecated\\b",
+    "\\bdegraded\\b",
+    "\\bunexpected\\b",
+    "\\bmismatch\\b",
+    "\\bout of range\\b",
+    "\\bexceed(ed|s)?\\b",
+    "\\blow (memory|disk|level|volume)\\b",
+    "\\bexpired?\\b",
+    "\\bflagged\\b",
+    "\\bcaution\\b"
+  ],
+  "ignore": [
+    "\\b(no|0|zero) (errors?|failures?|warnings?|exceptions?|faults?)\\b",
+    "\\b(errors?|failures?|failed|warnings?|faults?)\\s*[:=]\\s*0\\b",
+    "\\bwithout (errors?|warnings?)\\b",
+    "\\berror ?(handling|handler|log|level)\\b"
+  ],
+  "markers": [
+    "\\bstart(ing|ed|up)\\b",
+    "\\binitiali[sz](ing|ed|ation)\\b",
+    "\\bshut(ting)? ?down\\b",
+    "\\brestart(ing|ed)?\\b",
+    "\\breboot(ing|ed)?\\b",
+    "\\bpower(ed)? ?(on|off|up|down)\\b",
+    "\\blog(ged)? ?(in|on|off|out)\\b",
+    "\\bversion\\s*[:=]?\\s*v?\\d",
+    "\\bmaintenance\\b",
+    "\\bcalibrat(e|ed|ion)\\b",
+    "\\b(run|batch|session) (start|end|begin|complete)"
+  ]
+}
